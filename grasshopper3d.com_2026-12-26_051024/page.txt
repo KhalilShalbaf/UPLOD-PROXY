@@ -1,0 +1,117 @@
+Grasshopper
+
+ALGORITHMIC MODELING FOR RHINO
+
+Home
+View
+Forums/Support
+My Page
+All Discussions
+My Discussions
+boundary region of mulitiple curves
+Posted by I Mike on April 9, 2016 at 5:10am in Discussion
+View Discussions
+
+Hello! I just encounter a seemingly easy question, which is retrieving the exterior curves from a series of building blocks that need to be reorganize, but I don't have any idea, so could someone gives me a hand?
+
+sincerely
+
+Mike
+
+MySpace
+Facebook
+
+Views: 3141
+
+Attachments:
+ Site model 7250 - 1.3dm, 194 KB
+ building block boundary.gh, 6 KB
+Replies to This Discussion
+Permalink Reply by Hyungsoo Kim on April 9, 2016 at 6:38am
+
+Hi.
+
+Why you need extend & trim?
+
+Is it what you are after?
+
+Attachments:
+ buildingblockboundary_re.gh, 9 KB
+
+
+MCNEEL
+Permalink Reply by David Rutten on April 9, 2016 at 6:41am
+
+EDIT: Hyungsoo's solution is neater, you should use that one.
+
+The curves are really quite messy (several duplicates and closed curves going back on themselves) so I had to take a sledgehammer approach.
+
+If there's any way you can clean up the input (explode and SelDup in Rhino maybe?) you'll be able to come up with a faster approach.
+
+Attachments:
+ buildingblockboundary.gh, 7 KB
+Permalink Reply by I Mike on April 9, 2016 at 9:51am
+
+Thank you Hyungsoo and David, both solutions work well, and the reason why I want to extend and trim is that some curves don't connect to other edges, but I solve it by using Line/Line intersection to do this trick, thank you all again !
+
+RSS
+
+About
+
+
+MCNEEL
+Scott Davidson created this Ning Network.
+
+Welcome to
+Grasshopper
+
+Sign In
+
+Translate
+Search
+ Grasshopper3d Only
+Photos
+
+by Parametric House
+0 0
+
+by Parametric House
+0 0
+
+by Parametric House
+0 0
+
+by Parametric House
+0 0
+
+by Parametric House
+0 0
+
+Add Photos
+View All
+Videos
+
+Added by Parametric House
+0 0
+
+Added by Parametric House
+0 0
+
+Added by Parametric House
+0 0
+
+Added by Parametric House
+0 0
+
+Added by Parametric House
+0 0
+
+Added by Parametric House
+0 0
+
+Add Videos
+View All
+
+© 2026   Created by Scott Davidson.   Powered by 
+
+Badges  |  Report an Issue  |  Terms of Service
